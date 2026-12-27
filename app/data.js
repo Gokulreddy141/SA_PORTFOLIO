@@ -5,7 +5,7 @@ export const profile = {
   intro: 'I help people fix computer, account and network problems across Microsoft 365, Windows and Active Directory. Based in Sheffield, UK.',
   email: 'gokulreddyjobs@gmail.com',
   phone: '07554 469608',
-  github: 'github.com/repos', // change to your own: github.com/your-username
+  github: 'github.com/Gokulreddy141', // change to your own: github.com/your-username
   linkedin: 'linkedin.com/in/gokulreddy141',
 };
 
